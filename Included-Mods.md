@@ -4,6 +4,8 @@
 
 Included mods are documented in the readme that is included with the mod, it is installed to the game's directory and is initially called info.rtf while it is in the tslpatchdata folder but renamed to main-readme.rtf once installed.
 
+More information can also be found in there such as anyone else who contributed in any way to the project, as well as mods that are no longer included are listed there.
+
 ***
 
 **bead-v**
@@ -15,7 +17,6 @@ Included mods are documented in the readme that is included with the mod, it is 
 
 **Ashton Scorpius**
 
-                 	- Ebon Hawk Downloadable Map (No Longer Included) - Ebon Hawk Map Unlocks On Enter Instead
 			- Jedi Malak Mouth Fix
 			- Twilek Head Fixes Option A
 
@@ -31,12 +32,7 @@ Included mods are documented in the readme that is included with the mod, it is 
 			- Zhug Attack Fix for TSLRCM v1.1
 			- Minor Fixes for K2 v1.5
 			- Shader Fixes for K2 v1.1
-			- Feat Fixes for K2 v1.1 ( Not Included Yet )
 			- Minor Fixes for K1 v1.1
-			- Dense Aliens for K1 ( Not Included Yet )
-			- Jedi Tailor for K1 v1.4 ( Not Included Yet )
-			- Korriban - Back in Black for K1 v2.3 ( Not Included Yet )
-			- Republic Soldier Fix for K1 v1.3( Not Included Yet )
 
 **Stoney**
 
@@ -60,7 +56,6 @@ Included mods are documented in the readme that is included with the mod, it is 
 **VarsityPuppet**
 
          		- Malachor V Sideways opening doors
-			- Peragus Tweak ( removed due to a bug )
 			- Trayus Rank Reform
 
 **danil-ch**
@@ -74,20 +69,11 @@ Included mods are documented in the readme that is included with the mod, it is 
 
 			- Re-scaled Trandoshans
 
-**Alvar007**
-
-         		- Darth Malak Model Included From Playable Darth Malak Mod ( no longer included )
-
 **Marauder**
 
          		- Mandalorian Chamber Mark III Fix ( any dialog fixes might have been broken since tslrcm 1.8.6 implementation )
-			- Reduced Graphics Mod ( optional )
 			- Robe Description Fix ( any dialog fixes might have been broken since tslrcm 1.8.6 implementation )
 			- Droid Anatomy Description Fix ( any dialog fixes might have been broken since tslrcm 1.8.6 implementation )
-
-**jonathan7**
-
-         		- Bodies Stay Mod ( no longer included )
 
 **ndix UR**
 
