@@ -1,7 +1,7 @@
 ***
 
 <p align="center">
-**The Expanded Galaxy Project by Thor110**
+<b>The Expanded Galaxy Project by Thor110</b>
 </p>
 
 ***
