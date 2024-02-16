@@ -1,6 +1,6 @@
 ***
-
 **Project Story**
+***
 
 The current ideas for the story are all over the place on my computer, but I will try to condense them into this wiki over the coming weeks.
 
