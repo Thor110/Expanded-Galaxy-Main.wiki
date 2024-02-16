@@ -10,7 +10,7 @@ Included mods are documented in the readme that is included with the mod, it is 
 			- Ebon Hawk Model Fixes
 			- Kreias Vibrosword
 			- Rocket Launcher Sounds
-
+***
 **Ashton Scorpius**
 
                  	- Ebon Hawk Downloadable Map (No Longer Included) - Ebon Hawk Map Unlocks On Enter Instead
