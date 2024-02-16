@@ -5,25 +5,25 @@
 I will now house frequently asked questions on this page.
 
 ***
-1
+* 1
 
 Q : Will it be possible to install any other mods with this mod?
 
 A : I don't know, it depends on the mod.
 
-2
+* 2
 
 Q : Will it be possible to play KotOR's story then TSL's story as the same character?
 
 A : No due to variable limitations imposed by the game saves it is not possible to just merge both global variable files.
 
-3
+* 3
 
 Q : Do I have to install both Expanded Galaxy & the Port?
 
 A : No.
 
-4
+* 4
 
 Q : Can I be a voice artist for the project?
 
@@ -60,6 +60,7 @@ Q : How much will this change the original games?
 A : I am going to try and stick to the Lore of the Universe and both games as much as possible as well as try to make sure that all additional content is optional so that a playthrough of just the original content is possible as well with the odd exception of content from TSLRCM and eventually making M478 optional.
 
 10
+
 Q : What are the benefits of having the KotOR in TSL's engine?
 
 A : There are almost too many to list. So here is a short list.
