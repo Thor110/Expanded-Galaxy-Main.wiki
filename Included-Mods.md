@@ -4,6 +4,8 @@
 
 Included mods are documented in the readme that is included with the mod, it is installed to the game's directory and is initially called info.rtf while it is in the tslpatchdata folder but renamed to main-readme.rtf once installed.
 
+***
+
 **bead-v**
 
 			- Upgradeable Swoop Bike Mod
